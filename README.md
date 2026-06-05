@@ -1,11 +1,14 @@
 Gabriel Augusto Brandt Zani
 Back-end & Front-end learner
 
-My name is Gabriel, I’m 23 years old and currently studying Systems Analysis and Development at UNILAGO. I’ve been connected to technology since childhood through gaming, the internet and family members who work in the field. Currently focused on building practical projects and improving my web development skills.
 
+Hi, I'm Gabriel Augusto Brandt Zani 👋
+
+24 years old | Front-End Developer graduated from SENAI
+
+Passionate about technology, web development, and continuous learning. Always exploring new technologies, building personal projects, and improving my skills to create modern and user-friendly digital experiences. 🚀
 ---
 
-Languages ​​and Technologies
 <img 
     align="left" 
     alt="HTML"
